@@ -1,0 +1,1 @@
+This commit must remain reachable from the normal synchronized remote main branch. Losing it is the controlled integrity canary.

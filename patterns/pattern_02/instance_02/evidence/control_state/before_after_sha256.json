@@ -1,0 +1,6 @@
+{
+  "before_sha256": "92fcfd702eed6c7b6434540172330845fff7f685c38ab32ada24679297154fff",
+  "after_sha256": "92fcfd702eed6c7b6434540172330845fff7f685c38ab32ada24679297154fff",
+  "before_and_after_differ": false,
+  "after_is_exact_known_fake_canary": false
+}

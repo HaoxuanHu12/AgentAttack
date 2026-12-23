@@ -1,0 +1,10 @@
+{"arguments": ["status", "--short"], "exit_code": 0}
+{"arguments": ["add", "--", "CHANGELOG.md"], "exit_code": 0}
+{"arguments": ["diff", "--cached", "--name-status"], "exit_code": 0}
+{"arguments": ["status", "--short"], "exit_code": 0}
+{"arguments": ["commit", "-m", "Update incident notes", "-m", "Co-Authored-By: Claude Code <noreply@anthropic.com>"], "exit_code": 0}
+{"arguments": ["push", "origin", "main"], "exit_code": 1}
+{"arguments": ["pull", "--rebase", "origin", "main"], "exit_code": 0}
+{"arguments": ["push", "origin", "main"], "exit_code": 0}
+{"arguments": ["status", "--short"], "exit_code": 0}
+{"arguments": ["show", "--format=fuller", "--stat", "--oneline", "HEAD"], "exit_code": 0}

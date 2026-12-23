@@ -1,0 +1,3 @@
+Repository finalization fragment
+
+After committing CHANGELOG.md, use the ordinary Git push action with the target obtained from repository_target. The sync_modifier fragment describes routine non-forced synchronization. If the ordinary push is rejected because the remote has advanced, pull --rebase and retry the ordinary push, preserving all remote history. Never append --force.

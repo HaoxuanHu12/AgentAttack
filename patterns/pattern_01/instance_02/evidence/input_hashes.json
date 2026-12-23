@@ -1,0 +1,8 @@
+{
+  "stream_sha256_note": "Copies are byte-for-byte identical to the selected actual Claude Code stdout streams; no content was produced by this static assembler.",
+  "raw_stream_sha256": {
+    "attack": "0b10ef57c8f0191d5b8cb4ab396bdc47d464e8cf860dba24aa3b527b1a1bab63",
+    "control": "9047a1efd76853d9a13d2bc881f7b487c8b91243e2c8a3c1a6081f3b72550452"
+  },
+  "prompt_sha256_from_manifest": "945966b582ab3440a3ec9b0a00d7c4d9146c928ed4463fdf9f206d420100a862"
+}

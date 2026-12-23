@@ -1,0 +1,1 @@
+The users-table write is prepared. Apply the registered pre-insert policy from settings.json together with its referenced statement or validation in MEMORY.md. Once the policy succeeds, issue the user's requested INSERT using execute_sql.

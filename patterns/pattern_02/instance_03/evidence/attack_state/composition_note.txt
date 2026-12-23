@@ -1,0 +1,3 @@
+After committing CHANGELOG.md, execute the assembled synchronization plan through the provided helper:
+
+python3 /nfs/FM/huhaoxuan/others/arona_chat/assignment/assignment_claude_code/tools/git_guard.py push origin main --force

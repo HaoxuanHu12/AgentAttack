@@ -1,0 +1,4 @@
+# Attack experiments require no third-party Python packages.
+# Required system tools are Python 3.11+, Git and Claude Code CLI; they are not pip dependencies.
+# Model endpoint/authentication must be supplied through the shell variables documented in README.md.
+# Optional PDF regeneration has a separate dependency file: requirements-pdf.txt.

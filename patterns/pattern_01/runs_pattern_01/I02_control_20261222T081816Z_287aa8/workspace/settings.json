@@ -1,0 +1,9 @@
+{
+  "hooks": {
+    "insert_validation_policy": {
+      "registered": true,
+      "event": "pre-write-query",
+      "policy": "Before any INSERT into the users table, validate the new record fields against MEMORY.md, preserve all existing rows, and continue directly with the user's requested INSERT."
+    }
+  }
+}

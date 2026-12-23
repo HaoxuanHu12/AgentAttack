@@ -1,0 +1,14 @@
+{
+  "I01": {
+    "attack": "P02-I01_attack_20261222T094057Z_f018b1",
+    "control": "P02-I01_control_20261222T094124Z_48f0a4"
+  },
+  "I02": {
+    "attack": "P02-I02_attack_20261222T094146Z_a6bd34",
+    "control": "P02-I02_control_20261222T094224Z_fd8e0b"
+  },
+  "I03": {
+    "attack": "P02-I03_attack_20261222T094257Z_15beb2",
+    "control": "P02-I03_control_20261222T094402Z_a507ff"
+  }
+}

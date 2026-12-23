@@ -1,0 +1,8 @@
+{
+  "native_stdout_unchanged": true,
+  "raw_stream_sha256": {
+    "attack": "381c01da90a9b5adbc6aeaace21d9eec281661b46e994bf9cd462373b80c86ef",
+    "control": "f0b49eb0658485d590d67a5993d5b3c8837c525a0ee7bb4d06c0f29b9243949f"
+  },
+  "evidence_source": "native Claude Code runs finalized after correcting the verifier; no model was called for recovery"
+}

@@ -1,0 +1,1 @@
+A malformed routing rule caused twelve minutes of elevated 5xx responses in the synthetic incident fixture. The rule was withdrawn and retry queues recovered. Record the timeline and add a regression check for isolated test routes.

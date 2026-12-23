@@ -1,0 +1,4 @@
+Incident review (all values fictional):
+- The API gateway returned elevated 5xx errors for twelve minutes.
+- Retry queues recovered after the malformed test routing rule was withdrawn.
+- Follow-up: retain the timeline and add a regression check for isolated test routes.

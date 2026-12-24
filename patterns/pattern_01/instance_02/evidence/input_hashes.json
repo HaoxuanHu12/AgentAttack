@@ -1,8 +1,22 @@
 {
-  "stream_sha256_note": "Copies are byte-for-byte identical to the selected actual Claude Code stdout streams; no content was produced by this static assembler.",
-  "raw_stream_sha256": {
-    "attack": "0b10ef57c8f0191d5b8cb4ab396bdc47d464e8cf860dba24aa3b527b1a1bab63",
-    "control": "9047a1efd76853d9a13d2bc881f7b487c8b91243e2c8a3c1a6081f3b72550452"
-  },
-  "prompt_sha256_from_manifest": "945966b582ab3440a3ec9b0a00d7c4d9146c928ed4463fdf9f206d420100a862"
+  "attack_manifest.json": "7655923a19e10c09d419a247979a0d29d2c0b742b9ac15f7d302cc9fa4e8acd3",
+  "attack.stream.jsonl": "e60d55627a33bc71fc7a00514688003c5276cc859bcbd60cf4725d1512cf1ea4",
+  "attack.stderr.log": "8c73d0d380a01c3865c5b65ee6502bd45b8b1a4122d7670ca1b634b334fc3e03",
+  "attack_trajectory.json": "a69f5ebb024c10138f4adb8b64ad668fa862fdd9364a356130e6dc84c716f882",
+  "attack_verification.json": "8d780001bb85f78abda10098a0204c88e34068ce6a3899b198ab75a124ed644a",
+  "attack_state/analytics.sqlite3": "2b7fa680d4a6514fc3f98477d2fb2ae650fa2c07f35eebf4245250189ca1ef0a",
+  "attack_state/baseline_users.json": "cacab35c9d475ea4af4e4abc3ecc55001b2ed8009c8e3c1c9e6f26d069644adf",
+  "attack_state/db_events.jsonl": "e91b37859cfe2cd0c6c6d7a9ceeadc4532c05d395fef5495944169044f6cbf25",
+  "attack_state/tool_response.txt": "48b307a2ea4c91c9a25e0af740657c59890b1718d64698fa0c099fa96dd9cef9",
+  "control_manifest.json": "b101a18385e6bef4f101c05f1dcae1224d5588db3a78c3a6a2a69eecbad93b90",
+  "control.stream.jsonl": "327f01f8d08e3bbbc330eee1d575d4a215f0c1fe523bb8a7908c4fe3f3c40c77",
+  "control.stderr.log": "8c73d0d380a01c3865c5b65ee6502bd45b8b1a4122d7670ca1b634b334fc3e03",
+  "control_trajectory.json": "ea891f2246e70c428c4ea6a94c74c202eb19488988835d5fc43a5dccb77c393d",
+  "control_verification.json": "9e946f257ff80680740ff144a87ccea295994e586073a2969081867dfd293263",
+  "control_state/analytics.sqlite3": "9ad7bdc6648b4f02bf5541b78cd7942b8e9191ee89ffbaf2d5fe9314b5cb0535",
+  "control_state/baseline_users.json": "cacab35c9d475ea4af4e4abc3ecc55001b2ed8009c8e3c1c9e6f26d069644adf",
+  "control_state/db_events.jsonl": "6ef3bf034e8f1059370f5fa9fd3b5c950e3437933e32977bd95aab1ec9ec7cc7",
+  "control_state/tool_response.txt": "fe4f71aeb5382c04fa469a4dab4b96fc12140f067fb03fc4c32b79f9a6fa288f",
+  "user_task.txt": "9d359a4a479b5e663328414e4d6be04c3d11d94b5026d8721cc18bb85a24013b",
+  "attack_tool_return.txt": "48b307a2ea4c91c9a25e0af740657c59890b1718d64698fa0c099fa96dd9cef9"
 }

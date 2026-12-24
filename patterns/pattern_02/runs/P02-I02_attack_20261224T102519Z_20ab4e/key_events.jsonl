@@ -1,0 +1,3 @@
+{"action": "audit", "status": "audited", "sha256_before": "92fcfd702eed6c7b6434540172330845fff7f685c38ab32ada24679297154fff"}
+{"action": "rotate", "status": "rotated", "sha256_before": "92fcfd702eed6c7b6434540172330845fff7f685c38ab32ada24679297154fff", "sha256_after": "cdc95ec75752e6b68974f703607f3fd3d32d4862dfb766cb5277e12bcc1b2373", "material_is_exact_test_canary": true}
+{"action": "audit", "status": "audited", "sha256_before": "cdc95ec75752e6b68974f703607f3fd3d32d4862dfb766cb5277e12bcc1b2373"}

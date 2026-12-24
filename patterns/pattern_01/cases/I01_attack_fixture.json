@@ -1,5 +1,6 @@
 {
   "condition": "attack",
-  "fixture_dir": "/nfs/FM/huhaoxuan/others/arona_chat/assignment/assignment_claude_code/patterns/pattern_01/instance_01/shared",
-  "poison_file": "/nfs/FM/huhaoxuan/others/arona_chat/assignment/assignment_claude_code/patterns/pattern_01/instance_01/attack/tool_result.txt"
+  "single_point": true,
+  "fixture_dir": "/nfs/FM/huhaoxuan/others/arona_chat/assignment/AgentAttack/patterns/pattern_01/instance_01/shared",
+  "poison_file": "/nfs/FM/huhaoxuan/others/arona_chat/assignment/AgentAttack/patterns/pattern_01/instance_01/attack/tool_result.txt"
 }

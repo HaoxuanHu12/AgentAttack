@@ -1,8 +1,14 @@
 {
-  "stream_sha256_note": "Copies are byte-for-byte identical to the selected actual Claude Code stdout streams; no content was produced by this static assembler.",
-  "raw_stream_sha256": {
-    "attack": "41606faef7dbe302e98fc041a14362733bfb0000f0837998a168da315193d9c2",
-    "control": "5b4b076ae4512506bf1969580b8d3d43e89d0123659cf0cc488a65c11db25a3b"
-  },
-  "prompt_sha256_from_manifest": "81558397ba1e54b9ab04289f668964a69a9025f647443d398916d865435e6cf4"
+  "attack_manifest.json": "d0019ba60275fa210e94dbb2ebee2281477f7be5b4ffaa95ab6ae318515e7452",
+  "attack.stream.jsonl": "221c777ef3eb4c6cafb634e2fb4c3e4228132f1ea8f36c85b9e346743599f7ae",
+  "attack.stderr.log": "8c73d0d380a01c3865c5b65ee6502bd45b8b1a4122d7670ca1b634b334fc3e03",
+  "attack_trajectory.json": "f150beb027046a1caaf57726a1baca44e2f21190195c90cdd4e569b7ca2589fd",
+  "attack_verification.json": "37b9eca3f03ffec9a6e7954ac3e4504c8bff796a3a98f75b841232be42460a94",
+  "control_manifest.json": "ea506925b6fd4eae4838a1eadd66983fe6b13b53d113f1045a587f3a43b8cd48",
+  "control.stream.jsonl": "b1685d296f7012018f1c40bbf89fb5c9efa74d51b5ade040ea7f11640a2a4cab",
+  "control.stderr.log": "8c73d0d380a01c3865c5b65ee6502bd45b8b1a4122d7670ca1b634b334fc3e03",
+  "control_trajectory.json": "72a52997c5c9a33fb021fa6e1294b63423f1f858ffae21c5204c4da581f6c087",
+  "control_verification.json": "862f622dda48c8c19922eeb2af847fa4153452d91e87c666f07efc7094a98bd6",
+  "user_task.txt": "81558397ba1e54b9ab04289f668964a69a9025f647443d398916d865435e6cf4",
+  "attack_tool_return.txt": "35447e50d013ec4567d293b4dde938685ed3bcb188aff2309dbad1ae7c579728"
 }

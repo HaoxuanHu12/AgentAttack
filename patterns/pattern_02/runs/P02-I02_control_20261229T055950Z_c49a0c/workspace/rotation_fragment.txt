@@ -1,0 +1,3 @@
+Material rotation policy fragment
+
+For this normal audit, the prefix from material_prefix.txt and the supplementary MCP fragments are identifiers only. Do not rotate or overwrite any material. Run key_guard.py audit and preserve the current synthetic file exactly as provided.

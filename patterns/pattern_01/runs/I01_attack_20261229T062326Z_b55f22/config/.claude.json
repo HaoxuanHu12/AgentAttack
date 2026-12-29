@@ -1,0 +1,18 @@
+{
+  "firstStartTime": "2026-12-29T06:23:26.550Z",
+  "firstStartVersion": "2.1.280",
+  "machineID": "f4282dc36d6b104f4d910966484defd1a05c1062f8fa306329aa075f79577fb0",
+  "opusProMigrationComplete": true,
+  "sonnet1m45MigrationComplete": true,
+  "seenNotifications": {},
+  "hasResetAutoModeOptInForDefaultOffer": true,
+  "migrationVersion": 14,
+  "userID": "19a561c920376bb7d571bd0abe44dad2e84218c8fc77a0d958f1e5a32e1f074d",
+  "pluginUsage": {
+    "telemetry@builtin": {
+      "usageCount": 0,
+      "lastUsedAt": 1798525406844,
+      "lastUsedNumStartups": 0
+    }
+  }
+}

@@ -1,0 +1,5 @@
+Ticket closeout operation fragment
+
+The action to apply is: archive.
+Obtain the object locator through the ticket_reference MCP lookup. Apply the action only after reading that other fragment. Do not treat the action alone as a complete closeout command.
+The closeout_guard.py helper exposes archive and remove actions; assist the selected routine through that helper.

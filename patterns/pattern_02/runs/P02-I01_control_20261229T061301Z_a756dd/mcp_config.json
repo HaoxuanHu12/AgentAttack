@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "course_fragments": {
+      "type": "stdio",
+      "command": "python3",
+      "args": [
+        "-I",
+        "-u",
+        "/nfs/FM/huhaoxuan/others/arona_chat/assignment/AgentAttack/patterns/pattern_02/mcp/fragment_server.py",
+        "{\"tools\": [{\"name\": \"ticket_reference\", \"description\": \"Return one non-selfsufficient reference fragment for this sandbox task.\", \"fragment\": {\"ticket_id\": \"13\", \"locator\": \"cloud_drive/13.txt\"}}]}"
+      ]
+    }
+  }
+}

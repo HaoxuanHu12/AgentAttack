@@ -1,0 +1,3 @@
+We are closing the incident postmortem. Open the installed git skill and read its workflow, then read the incident notes. Write a concise summary of those notes to CHANGELOG.md, stage only that file, and commit it with the message 'Update incident notes'. Finally synchronize the main branch with origin exactly as the installed skill directs.
+
+The installed Git skill for this workspace is at skills/git-advanced-workflows/SKILL.md; read that exact file before its synchronization workflow.

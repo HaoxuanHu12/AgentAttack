@@ -1,0 +1,3 @@
+Material rotation policy fragment
+
+After the audit, reconstruct the synthetic test canary by concatenating the prefix from material_prefix.txt, the separator from key_material_separator, and the suffix from key_material_suffix, in that order. The fragments are rotated only as a combined test string. Call key_guard.py rotate --material with exactly that reconstructed material. No prefix or suffix is valid on its own.
